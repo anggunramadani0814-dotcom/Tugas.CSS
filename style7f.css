@@ -1,0 +1,27 @@
+body{
+    font-family: Arial;
+}
+.teks1{
+    font-size: 16px;
+    color: gray
+}
+.search-box{
+    width: 400px;
+    padding: 5px
+}
+.teks2{
+    font-size: 16px;
+    color: gray
+}
+.button{
+    background-color: rgb(64, 64, 224);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    width: 400px;
+    padding: 15px;
+    cursor: pointer
+}
+.button:hover{
+    background-color: rgb(9, 9, 179);
+}

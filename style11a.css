@@ -1,0 +1,10 @@
+.grid{
+    display: grid;
+    grid-template-columns: 200px 75px;
+}
+.grid div:first-child{
+    background-color: lightblue;
+}
+.grid div:last-child{
+    background-color: lightpink;
+}

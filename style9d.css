@@ -1,0 +1,19 @@
+.box{
+    background-color: rgb(42, 38, 38);
+    width: 350px;
+    height: 150px;
+    padding: 5px
+}
+.h1{
+    font-family: Arial;
+    font-weight: bold;
+    color: white;
+    margin-left: 5px;
+
+}
+.teks{
+    color: rgb(196, 191, 191);
+    font-family: Arial;
+    font-size: 15px;
+    margin-left: 5px;
+}

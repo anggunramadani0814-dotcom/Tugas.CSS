@@ -1,0 +1,77 @@
+.CARD{
+    display: flex;
+    gap: 10px;
+}
+.card-1, .card-2, .card-3{
+    width: 250px;
+    height: 400px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+
+}
+.gambar{
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.nama-1{
+    font-weight: bold;
+    font-family: Arial;
+    padding: 5px
+}
+.nama-2{
+    font-weight: bold;
+    font-family: Arial;
+    padding: 5px
+}
+.nama-3{
+    font-weight: bold;
+    font-family: Arial;
+    padding: 5px
+}
+.mutual{
+    display: flex;
+    align-items: center;
+    gap: 5px
+}
+.mutual-1{
+    font-family: Arial;
+    color: gray;
+    font-size: 14px;
+    padding: 3px
+}
+.mutual-2{
+    font-family: Arial;
+    color: gray;
+    font-size: 14px;
+    padding: 3px
+}
+.mutual-3{
+    font-family: Arial;
+    color: gray;
+    font-size: 14px;
+    padding: 3px
+}
+.gambar-2{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin-left: 5px;
+}
+.btn{
+    background-color: rgb(0, 72, 255);
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    margin-left: 5px;
+    width: 100px;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.btn:hover{
+    background-color: rgb(114, 114, 222);
+}

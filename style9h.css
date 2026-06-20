@@ -1,0 +1,45 @@
+.logo, .text-box, .btn{
+    text-align: center;
+}
+.logo{
+    font-family:Arial;
+    width: 50px 80px;
+    font-weight: bold;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+.G{
+    color: blue
+}
+.o1{
+    color: red
+}
+.o{
+    color: orange
+}
+.g{
+    color: blue
+}
+.l{
+    color:green
+}
+.e{
+    color: red
+}
+
+.search-box{
+    box-shadow: 3px 3px 5px gray;
+    border: none;
+    border-radius: 35px;
+    width: 400px;
+    padding: 15px;
+    margin-bottom: 30px;
+}
+.btn-1, .btn-2{
+    border: none;
+    background-color: rgb(208, 206, 206);
+    padding: 10px;
+}
+.btn-1{
+    margin-right: 10px;
+}

@@ -1,0 +1,10 @@
+.teks{
+    display: inline-block;
+    vertical-align: middle;
+}
+.btn{
+    display: inline-block;
+    padding: 6px 12px;
+    vertical-align: middle;
+    margin-left: 5px;
+}

@@ -1,0 +1,29 @@
+.name1{
+    width: 100px;
+    border-radius: 5px;
+    padding: 5px
+}
+.name2{
+    width: 100px;
+    border-radius: 5px;
+    padding: 5px
+}
+.email{
+    width: 220px;
+    border-radius: 5px;
+    padding: 5px;
+    margin-top: 5px;
+}
+.btn{
+    border: none;
+    border-radius: 5px;
+    padding: 8px;
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    width: 232px;
+    margin-top: 5px;
+}
+.btn:hover{
+    background-color: rgb(44, 77, 209);
+}

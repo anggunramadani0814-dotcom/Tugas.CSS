@@ -1,0 +1,168 @@
+body{
+    font-family: Arial;
+    margin: 0;
+}
+
+.icon{
+    width: 40px;
+    height: 40px;
+}
+
+.pp{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
+nav{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    padding-top: 20px;
+    box-shadow: 0 2px 8px rgb(136, 135, 135);
+}
+
+nav .tab{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-left: 120px;
+}
+
+input{
+    border: none;
+    background-color: rgb(231, 230, 230);
+    border-radius: 40px;
+    padding: 10px;
+    width: 250px;
+}
+
+button{
+    background-color: rgb(231, 230, 230);
+    border: none;
+    border-radius: 40px;
+    color: black;
+    font-weight: bolder;
+    padding: 10px;
+    margin-left: 100px;
+}
+
+.page{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.c-menu{
+    display: block;
+    padding:20px;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.n-menu{
+    margin-left: 10px;
+}
+
+.container{
+    display: block;
+    margin-top: 10px;
+}
+
+.c{
+    display: flex;
+    align-items:  center ;
+    justify-content: space-around;
+    padding: 10px;
+    border: none;
+    box-shadow: 1px 1px 5px black;
+    border-radius: 10px;
+    background-color: rgb(245, 246, 249);
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+input{
+    border-radius: 30px;
+    background-color: rgb(222, 220, 220);
+    width: 300px;
+}
+
+.plus{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+
+.teks{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.c-notif{
+    margin-right: 30px;
+}
+.undo{
+    color: blue;
+    font-size: 14px;
+}
+
+.t-abu{
+    color: grey;
+    font-size: 14px;
+}
+
+hr{
+    width: 270px;
+    background-color: grey;
+}
+
+h3{
+    color: grey;
+}
+
+.profil{
+    display: flex;
+    align-items:last baseline;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.name{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.confir{
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.con{
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 8px;
+    width: 70px;
+    margin-left: 0%;
+}
+
+.del{
+    background-color: lightgray;
+    color: black;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 8px;
+    width: 70px;
+    margin-left: 10px;
+}

@@ -1,0 +1,43 @@
+.teks{
+    font-family: Arial;
+    font-weight: bold;
+}
+.pickup{
+    border : none;
+    background-color: rgb(230, 228, 228);
+    padding: 8px ;
+    width: 300px;
+    height: 15px;
+    margin-bottom: 5px;
+}
+.destination{
+    border: none;
+    background-color: rgb(230, 228, 228);
+    padding: 8px;
+    width: 300px;
+    height: 15px;
+    margin-bottom: 30px;
+}
+.now{
+    border: none;
+    background-color: black;
+    color: white;
+    width: 130px;
+    padding: 10px;
+    margin-right: 10px;
+    cursor: pointer
+}
+.now:hover{
+    background-color: rgb(53, 51, 51);
+}
+.later{
+    border: none;
+    background-color: rgb(230, 228, 228);
+    color: black;
+    width: 130px;
+    padding: 10px;
+    cursor: pointer
+}
+.later:hover{
+    background-color: rgb(108, 106, 106);
+}

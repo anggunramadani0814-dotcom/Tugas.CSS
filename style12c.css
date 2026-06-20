@@ -1,0 +1,9 @@
+.flex{
+    display: flex;
+    justify-content: space-between;
+}
+.flex div{
+    background-color: lightpink;
+    width: 30px;
+    padding: 10px
+}

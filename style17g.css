@@ -1,0 +1,206 @@
+body{
+    margin: 0;
+    font-family: Arial;
+}
+nav{
+    padding: 15px;
+    border:1px grey;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 1px 1px 1px grey;
+    position: fixed;
+    width: 98%;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+}
+
+.img{
+    width: 50px;
+    height: 50px;
+}
+
+h2{
+    font-family: Arial;
+}
+
+input{
+    border-radius: 20px;
+    background-color: white;
+    width: 40%;
+    height: 30px;
+    margin-left: 100px;
+    margin-right: 20px;
+}
+
+.img2{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(213, 214, 219);
+    border: none;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.pp{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+button{
+    border: none;
+    border-radius: 40px;
+    background-color: rgb(213, 214, 219);
+    color: grey;
+    font-family: Arial;
+    padding: 18px;
+    margin-left: 180px;
+    margin-right: 20px;
+    width: 110px;
+}
+
+main{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.video{
+    width: 60%;
+    padding: 20px;
+    display: block;
+    align-items: center ;
+}
+
+.jadoo-1{
+    width: 800px;
+    height: 400px;
+}
+
+.channel{
+    display: flex;
+    width: 700px;
+    padding: 5px;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+p{
+    color: grey;
+    font-size: 13px;
+}
+
+.pp-jadoo{
+    width: 70px;
+    height: 70px;
+    border: 50%;
+}
+
+.subscribe{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}
+
+.subscribe:hover{
+    background-color: rgb(54, 53, 53);
+}
+
+.desc{
+    background-color: lightgrey;
+    border-radius: 13px;
+    padding: 10px;
+    width: 780px;
+}
+
+.desc-text{
+    color: black;
+    font-size: 13px;
+}
+
+hr{
+    width: 730px;
+}
+
+.comment, .comment-1, .comment-2, .comment-3, .comment-4, .comment-5{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 20px;
+}
+
+.add{
+    display: block;
+    margin-left: 5px;
+}
+
+.add-comment{
+    border: none;
+    background-color: white;
+    color: grey;
+    font-size: 13px;
+    margin-left: 10px;
+    width: 720px;
+}
+
+.name{
+    color: black;
+    font-weight: bold;
+}
+
+.comment-info{
+    display: block;
+}
+
+.time{
+    display: flex;
+    gap: 12px;
+}
+
+.isi-comment{
+    color:black;
+}
+
+.comment-info p{
+    margin: 2px;
+}
+
+.container{
+    padding: 40px;
+    display: block;
+    align-items: flex-start;
+}
+
+.gambar{
+    width: 200px;
+    height: 100px;
+    border-radius: 3px;
+    object-fit: cover;
+}
+
+.container-{
+    display: flex;
+    margin-bottom: 25px;
+    align-items: flex-start;
+}
+
+.teks{
+    padding: 3px;
+    display: block;
+}
+
+.judul{
+    color: black;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 1px;
+}
+
+.username, .view{
+    color: grey;
+    font-size: 13px;
+}

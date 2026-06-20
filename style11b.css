@@ -1,0 +1,14 @@
+.grid{
+    display: grid;
+    grid-template-columns: 50px 1fr 75px;
+}
+
+.grid div:nth-child(1){
+    background-color: lightblue;
+}
+.grid div:nth-child(2){
+    background-color: lightpink;
+}
+.grid div:nth-child(3){
+    background-color: lightblue;
+}

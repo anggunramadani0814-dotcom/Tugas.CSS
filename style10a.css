@@ -1,0 +1,40 @@
+.container{
+    display: flex;
+    align-items: center;
+    gap: 15px
+}.profil{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.teks{
+    display: flex;
+    flex-direction: column;
+    font-family: Arial;
+    margin-right: 100px;
+}
+a{
+    text-align: none;
+    display: block;
+}
+.name{
+    font-weight: bold;
+}
+.desc{
+    color: gray;
+}
+.status{
+    color: gray;
+    font-size: 13px;
+}
+.btn{
+    background-color: blue;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    padding: 8px
+}
+.btn:hover{
+    background-color: rgb(125, 125, 240);
+}

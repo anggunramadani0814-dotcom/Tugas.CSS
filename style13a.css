@@ -1,0 +1,21 @@
+.container{
+    display: flex;
+}
+.left{
+    width: 100px;
+    background-color: lightpink;
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px
+}
+.right{
+    width: 200px;
+    background-color: lightblue;
+}
+.inner{
+    background-color: black;
+    COLOR: white
+}

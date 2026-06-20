@@ -1,0 +1,27 @@
+.container{
+    display: flex;
+}
+.left{
+    width: 100px;
+    background-color: lightpink;
+}
+.right{
+    width: 200px;
+    height: 80px;
+    background-color: lightblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.container-row2{
+   display: flex;
+   justify-content: space-between; 
+}
+.row2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    width: 35px;
+}

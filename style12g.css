@@ -1,0 +1,42 @@
+.container{
+    width: 400px;
+    display: block;
+    gap: 10px
+}
+.card1, .card2, .card3{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 10px
+}
+.profil{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+.teks{
+    font-family: Arial;
+    justify-content: center;
+    align-items: center;
+}
+.name{
+    font-size: 15px;
+    font-weight: bold;
+}
+.teks1, .teks2{
+    font-size: 14px;
+    color: gray
+}
+.btn{
+    width: 70px;
+    margin-left: auto;
+    border: none;
+    background-color: rgb(75, 75, 235);
+    border-radius: 5px;
+    padding: 8px;
+    color: white;
+    font-weight: bold;
+}
+.btn:hover{
+    background-color: rgb(32, 32, 182);
+}
